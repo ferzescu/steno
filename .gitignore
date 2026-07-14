@@ -1,0 +1,10 @@
+.venv/
+recordings/*.wav
+recordings/*.m4a
+transcripts/*.md
+__pycache__/
+*.pyc
+.DS_Store
+
+# secret: HF token (local only)
+.hf_token

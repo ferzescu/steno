@@ -1,0 +1,10 @@
+# Transcription engine (GPU, default) — runs Whisper on the Apple-Silicon GPU (Metal),
+# ~5x faster than CPU. Same weights/quality.
+mlx-whisper>=0.4.0
+
+# Fallback engine (CPU) — used when MLX is unavailable (--engine faster).
+faster-whisper>=1.0.0
+
+# Optional: speaker diarization ("4 people = 4 speakers"). Needs a free HF token.
+# Heavy (pulls torch); only imported when HF_TOKEN is set.
+pyannote.audio>=4.0.0
